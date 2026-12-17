@@ -1916,6 +1916,83 @@ src="https://www.facebook.com/tr?id=865642229459234&ev=PageView&noscript=1"
 
   /* ===== SEASONAL EDITION ===== */
 
+  /* Free session card */
+  .session-card {
+    margin-top: 1.5rem;
+    padding: 1.6rem 1.6rem 1.7rem;
+    background: var(--white, #fff);
+    border: 1.5px solid var(--red);
+    border-left-width: 5px;
+  }
+  .session-card-kicker { font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--red); font-weight: 600; margin-bottom: 0.55rem; }
+  .session-card-title { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 700; color: var(--dark); line-height: 1.25; margin-bottom: 0.6rem; }
+  .session-card-text { font-family: 'Lora', serif; font-size: 0.93rem; line-height: 1.7; color: var(--text-light); margin-bottom: 1.1rem; }
+  .enroll-session-wrap { max-width: 640px; margin: 0 auto 1.5rem; padding: 0 6%; box-sizing: content-box; }
+  .announce-track a { color: inherit; text-decoration: none; }
+  .announce-track a:hover { text-decoration: underline; }
+  .wl-select { appearance: auto; background: var(--white, #fff); color: var(--text); font-family: inherit; }
+
+  /* How did you hear card */
+  .heard-card {
+    position: fixed; left: 1.2rem; bottom: 1.2rem; z-index: 9000;
+    width: min(360px, calc(100vw - 2.4rem));
+    background: var(--white, #fff); border: 1px solid var(--cream-border);
+    box-shadow: 0 18px 50px rgba(0,0,0,0.18);
+    padding: 1.3rem 1.3rem 1.2rem;
+    transform: translateY(140%); opacity: 0; visibility: hidden;
+    transition: transform .45s ease, opacity .45s ease, visibility .45s;
+  }
+  .heard-card.show { transform: translateY(0); opacity: 1; visibility: visible; }
+  .heard-close { position: absolute; top: 0.4rem; right: 0.6rem; background: none; border: 0; font-size: 1.4rem; color: var(--text-light); cursor: pointer; }
+  .heard-q { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.05rem; color: var(--dark); margin: 0 1.2rem 0.9rem 0; line-height: 1.3; }
+  .heard-opts { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+  .heard-opts button { font-family: inherit; font-size: 0.8rem; padding: 0.45rem 0.75rem; border: 1px solid var(--cream-border); background: var(--cream); color: var(--text); cursor: pointer; }
+  .heard-opts button:hover { border-color: var(--red); color: var(--red); }
+  .heard-thanks { display: none; font-family: 'Lora', serif; color: var(--dark); }
+
+  /* Blog */
+  .blog-list { max-width: 980px; margin: 0 auto; padding: 4rem 6% 5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; }
+  .blog-card { background: var(--white, #fff); border: 1px solid var(--cream-border); padding: 1.8rem 1.8rem 1.6rem; cursor: pointer; transition: transform .2s ease, border-color .2s ease; display: flex; flex-direction: column; }
+  .blog-card:hover { transform: translateY(-3px); border-color: var(--red); }
+  .blog-card-meta { font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--red); font-weight: 600; margin-bottom: 0.7rem; }
+  .blog-card h3 { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 700; color: var(--dark); line-height: 1.25; margin-bottom: 0.7rem; }
+  .blog-card p { font-family: 'Lora', serif; font-size: 0.93rem; line-height: 1.7; color: var(--text-light); margin-bottom: 1rem; flex: 1; }
+  .blog-card-link { font-size: 0.8rem; font-weight: 600; color: var(--red); }
+  .home-blog { max-width: 1160px; margin: 0 auto; padding: 4.5rem 6% 1rem; }
+  .blog-teasers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin-top: 1.8rem; }
+  .blog-teasers .blog-card { padding: 1.3rem 1.3rem 1.2rem; }
+  .blog-teasers .blog-card h3 { font-size: 1.08rem; }
+  .blog-teasers .blog-card p { display: none; }
+  .post-wrap { max-width: 720px; margin: 0 auto; padding: 3.5rem 6% 4rem; box-sizing: content-box; }
+  .post-wrap .profile-back { margin-bottom: 2rem; color: var(--text-light); border-color: var(--cream-border); cursor: pointer; }
+  .post-wrap .profile-back:hover { color: var(--red); border-color: var(--red); }
+  .post-title { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 900; letter-spacing: -0.02em; line-height: 1.08; color: var(--dark); margin-bottom: 1rem; }
+  .post-dek { font-family: 'Lora', serif; font-size: 1.12rem; line-height: 1.7; color: var(--text-light); margin-bottom: 2.2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--cream-border); }
+  .post-body h2 { font-family: 'Playfair Display', serif; font-size: 1.45rem; font-weight: 700; color: var(--dark); margin: 2.4rem 0 0.9rem; }
+  .post-body p, .post-body li { font-family: 'Lora', serif; font-size: 1.02rem; line-height: 1.85; color: var(--text); }
+  .post-body p { margin-bottom: 1.15rem; }
+  .post-body ul, .post-body ol { margin: 0 0 1.3rem 1.3rem; }
+  .post-body li { margin-bottom: 0.5rem; }
+  .post-body strong { font-weight: 600; color: var(--dark); }
+  .post-table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1.6rem; font-size: 0.92rem; }
+  .post-table th, .post-table td { text-align: left; padding: 0.6rem 0.7rem; border-bottom: 1px solid var(--cream-border); }
+  .post-table th { font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--red); }
+  .post-note { background: rgba(179,32,29,0.05); border-left: 3px solid var(--red); padding: 1rem 1.2rem; margin: 1.5rem 0; }
+  .post-note p { margin: 0; font-size: 0.95rem; }
+  .post-cta { margin-top: 3rem; padding: 2rem; background: var(--cream-dark); border: 1px solid var(--cream-border); }
+  .post-cta-title { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 700; color: var(--dark); margin-bottom: 0.6rem; }
+  .post-cta p { font-family: 'Lora', serif; font-size: 0.95rem; line-height: 1.7; color: var(--text-light); margin-bottom: 1.2rem; }
+  .post-cta-row { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+  .post-more { margin-top: 3rem; }
+  .post-more-label { font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--red); font-weight: 600; margin-bottom: 1rem; }
+  .post-more .blog-list { padding: 0; grid-template-columns: 1fr 1fr; }
+  @media (max-width: 900px) { .blog-teasers { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 700px) {
+    .blog-list, .post-more .blog-list { grid-template-columns: 1fr; }
+    .blog-teasers { grid-template-columns: 1fr; }
+    .heard-card { left: 0.8rem; bottom: 0.8rem; }
+  }
+
   /* Static announcement bar (no scrolling) */
   .announce-bar { justify-content: center; }
   .announce-track { animation: none !important; transform: none !important; margin: 0 auto; }
@@ -1952,6 +2029,17 @@ src="https://www.facebook.com/tr?id=865642229459234&ev=PageView&noscript=1"
       <p id="wl-text">Not ready to enroll yet? Leave a parent's email and we'll send details and dates. No payment, no commitment.</p>
       <form class="wl-form" id="wl-form">
         <input type="email" class="wl-input" id="wl-email" aria-label="Parent's email" placeholder="parent@email.com" required autocomplete="email">
+        <select class="wl-input wl-select" id="wl-heard" aria-label="How did you hear about us?">
+          <option value="" disabled selected>How did you hear about us?</option>
+          <option>Instagram</option>
+          <option>A friend or another family</option>
+          <option>My debate coach or school</option>
+          <option>Discord</option>
+          <option>Google search</option>
+          <option>Reddit</option>
+          <option>I came to a past Champ Camp</option>
+          <option>Other</option>
+        </select>
         <div class="wl-error" id="wl-error">Please enter a valid email address.</div>
         <button type="submit" class="wl-submit" id="wl-submit">Send Me Updates</button>
       </form>
@@ -1965,6 +2053,14 @@ src="https://www.facebook.com/tr?id=865642229459234&ev=PageView&noscript=1"
   </div>
 </div>
 
+<div class="heard-card" id="heard-card" role="dialog" aria-label="How did you hear about Champ Camp?">
+  <button class="heard-close" id="heard-close" aria-label="Close">&times;</button>
+  <div class="heard-q">Quick question: how did you hear about Champ Camp?</div>
+  <div class="heard-opts" id="heard-opts">
+    <button>Instagram</button><button>A friend or family</button><button>Debate coach or school</button><button>Discord</button><button>Google</button><button>Reddit</button><button>Past camper</button><button>Other</button>
+  </div>
+  <div class="heard-thanks" id="heard-thanks">Thanks! That helps a lot.</div>
+</div>
 <div class="announce-bar" aria-label="Announcement">
   <div class="announce-track" id="announce-track"></div>
 </div>
@@ -1976,6 +2072,7 @@ src="https://www.facebook.com/tr?id=865642229459234&ev=PageView&noscript=1"
     <li><button onclick="goPage('about')" data-page="about">About</button></li>
     <li><button onclick="goPage('coaches')" data-page="coaches">Coaches</button></li>
     <li><button onclick="goPage('details')" data-page="details">Details</button></li>
+    <li><button onclick="goPage('blog')" data-page="blog">Blog</button></li>
     <li><button onclick="goPage('payment')" data-page="payment" class="nav-apply">Enroll</button></li>
   </ul>
   <div class="hamburger" id="hamburger" onclick="toggleMenu()">
@@ -1999,7 +2096,7 @@ src="https://www.facebook.com/tr?id=865642229459234&ev=PageView&noscript=1"
       <div class="hero-bottom">
         <p class="hero-tagline"><strong>From first rounds to first breaks, in five days.</strong> A live online camp for Lincoln-Douglas debaters, from brand new students to second-year varsity debaters who want to start breaking.</p>
         <div class="hero-actions">
-          <button class="btn-white" data-session onclick="openSessionSignup()">Free session, Dec 22 &rarr;</button>
+          <button class="btn-white" data-session onclick="openSessionSignup()">Free session, Dec 22, 7 PM CT &rarr;</button>
           <button class="btn-ghost" onclick="goPage('payment')">Enroll for $<span data-price>499</span></button>
         </div>
       </div>
@@ -2050,6 +2147,12 @@ src="https://www.facebook.com/tr?id=865642229459234&ev=PageView&noscript=1"
     <div class="review-more"><button class="btn-outline-dark" id="review-toggle" onclick="toggleReviews()">Show all 10 reviews</button></div>
   </section>
 
+  <section class="home-blog fade">
+    <div class="page-eyebrow">From the Blog</div>
+    <h2 class="intro-hed">Free guides for new debaters.</h2>
+    <div class="blog-teasers" id="blog-teasers"></div>
+  </section>
+
   <div class="parents-callout fade">
     <div>
       <div class="parents-callout-title">For Parents</div>
@@ -2095,6 +2198,45 @@ src="https://www.facebook.com/tr?id=865642229459234&ev=PageView&noscript=1"
       </div>
     </div>
   </div>
+  <footer>
+    <div class="footer-logo">Champ Camp 2026</div>
+    <div class="footer-info">Winter Bootcamp &middot; Jan 1&ndash;5 &middot; Online<br><span class="footer-legal-inline">Run by Atharva Srivastava LLC</span></div>
+    <div class="footer-links"><a href="mailto:mcneilatharva@gmail.com" class="footer-link">mcneilatharva@gmail.com</a><a href="https://www.instagram.com/champcamp2026/" target="_blank" class="footer-link">@champcamp2026</a></div>
+  </footer>
+</div>
+
+<!-- BLOG -->
+<div class="page" id="page-blog">
+  <div class="about-hero">
+    <div class="page-eyebrow">The Champ Camp Blog</div>
+    <h1 class="page-headline">Debate guides <em>for beginners.</em></h1>
+    <p class="page-sub">Short, plain-English guides from our coaches on how Lincoln-Douglas debate works and how new debaters start winning rounds.</p>
+  </div>
+  <div class="blog-list" id="blog-list"></div>
+  <footer>
+    <div class="footer-logo">Champ Camp 2026</div>
+    <div class="footer-info">Winter Bootcamp &middot; Jan 1&ndash;5 &middot; Online<br><span class="footer-legal-inline">Run by Atharva Srivastava LLC</span></div>
+    <div class="footer-links"><a href="mailto:mcneilatharva@gmail.com" class="footer-link">mcneilatharva@gmail.com</a><a href="https://www.instagram.com/champcamp2026/" target="_blank" class="footer-link">@champcamp2026</a></div>
+  </footer>
+</div>
+
+<div class="page" id="page-blog-post">
+  <article class="post-wrap">
+    <button class="profile-back" onclick="goPage('blog')">&larr; All guides</button>
+    <div class="page-eyebrow" id="post-meta">Guide</div>
+    <h1 class="post-title" id="post-title">Title</h1>
+    <p class="post-dek" id="post-dek"></p>
+    <div class="post-body" id="post-body"></div>
+    <div class="post-cta">
+      <div class="post-cta-title">Want a coach to walk your child through this?</div>
+      <p>Winter Bootcamp is five days of live online Lincoln-Douglas instruction, January 1&ndash;5, for grades 7 to 10.<span data-session> Not sure yet? Come to the free 30-minute session on Tuesday, December 22, at 7 PM Central.</span></p>
+      <div class="post-cta-row">
+        <button class="btn-red" data-session onclick="openSessionSignup()">Free Session Signup &rarr;</button>
+        <button class="btn-outline-dark" onclick="goPage('details')">See Camp Details</button>
+      </div>
+    </div>
+    <div class="post-more" id="post-more"></div>
+  </article>
   <footer>
     <div class="footer-logo">Champ Camp 2026</div>
     <div class="footer-info">Winter Bootcamp &middot; Jan 1&ndash;5 &middot; Online<br><span class="footer-legal-inline">Run by Atharva Srivastava LLC</span></div>
@@ -2189,6 +2331,12 @@ src="https://www.facebook.com/tr?id=865642229459234&ev=PageView&noscript=1"
         </ul>
         <button class="price-btn" onclick="goPage('payment')">Enroll Now &rarr;</button>
       </div>
+      <div class="session-card fade" data-session>
+        <div class="session-card-kicker">Free &middot; 30 minutes &middot; Zoom</div>
+        <div class="session-card-title">Try it first: free session, Tuesday, Dec 22, 7 PM CT</div>
+        <p class="session-card-text">For parents and students. Meet the coaches, see how a lesson runs, and ask anything.</p>
+        <button class="btn-red" onclick="openSessionSignup()">Sign Up Free &rarr;</button>
+      </div>
     </div>
   </div>
   <div class="faq-section">
@@ -2199,7 +2347,7 @@ src="https://www.facebook.com/tr?id=865642229459234&ev=PageView&noscript=1"
       <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>What does my child leave with?</span><span class="faq-toggle">+</span></button><div class="faq-a">Two finished cases, two judged practice rounds with written feedback, a one-page progress report, and a final-day showcase you can watch.</div></div>
       <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>What does the camp cover?</span><span class="faq-toggle">+</span></button><div class="faq-a">Lincoln-Douglas debate: how a round works, writing cases, cross-examination, rebuttals, and values. Varsity Debaters also learn to answer kritiks and theory and to make the strategic calls that win close rounds.</div></div>
       <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>Who fills in the signup?</span><span class="faq-toggle">+</span></button><div class="faq-a">A parent or guardian, especially for anyone under 13. You can enroll on the <a href="javascript:goPage('payment')">Enroll page</a> or email <a href="mailto:mcneilatharva@gmail.com">mcneilatharva@gmail.com</a>.</div></div>
-      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>What if camp doesn't fill?</span><span class="faq-toggle">+</span></button><div class="faq-a">We decide by December 29. If camp doesn't go ahead, you can choose a full refund or a place in our weekly beginner group.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>Is camp definitely happening?</span><span class="faq-toggle">+</span></button><div class="faq-a">Yes. Winter Bootcamp runs January 1&ndash;5 as scheduled, however many students enroll.</div></div>
       <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>Can we try it first?</span><span class="faq-toggle">+</span></button><div class="faq-a"><span data-session>Yes. We're holding a free 30-minute online session for parents and students on Tuesday, December 22 at 7 PM Central. <a href="javascript:openSessionSignup()">Sign up here</a> and we'll email you the link. </span>You can also email us any questions.</div></div>
       <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>What if my child has school on January 5?</span><span class="faq-toggle">+</span></button><div class="faq-a">That's fine. Every session is recorded, so they can watch what they missed. They also debate their second judged round in a make-up slot that week, so they still get both rounds of feedback and the progress report.</div></div>
       <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>What technology is needed?</span><span class="faq-toggle">+</span></button><div class="faq-a">A computer with a camera and microphone, and stable internet. Classes are on Zoom, and schedules and files are posted in Slack. We send setup steps after you enroll.</div></div>
@@ -2240,6 +2388,12 @@ src="https://www.facebook.com/tr?id=865642229459234&ev=PageView&noscript=1"
         <a class="btn-red enroll-pay" id="enroll-pay" href="mailto:mcneilatharva@gmail.com?subject=Winter%20Bootcamp%20signup">Email us to enroll &rarr;</a>
       </div>
     </div>
+    <div class="enroll-session-wrap"><div class="session-card fade" data-session>
+        <div class="session-card-kicker">Free &middot; 30 minutes &middot; Zoom</div>
+        <div class="session-card-title">Try it first: free session, Tuesday, Dec 22, 7 PM CT</div>
+        <p class="session-card-text">For parents and students. Meet the coaches, see how a lesson runs, and ask anything.</p>
+        <button class="btn-red" onclick="openSessionSignup()">Sign Up Free &rarr;</button>
+      </div></div>
     <p class="enroll-note fade"><strong>Returning camper?</strong> You pay $399. <a href="mailto:mcneilatharva@gmail.com">Email us</a> and we'll send your link.<br><strong>Sign up with a friend:</strong> when two or more of you enroll together, you each pay $399. <a href="mailto:mcneilatharva@gmail.com?subject=Signing%20up%20with%20a%20friend">Email us</a> your names before paying and we'll send your link.<br><strong>Refer a friend:</strong> you get $50 when they enroll. Have them email us your name.<br>Questions? We reply within 24 hours.</p>
   </div>
   <footer>
@@ -2415,10 +2569,13 @@ function toggleReviews() {
 }
 
 // Pages that map to their own clean URL (coach-profile is a dynamic sub-view and is not routed)
-var ROUTABLE_PAGES = ['home', 'about', 'coaches', 'details', 'payment'];
+var ORIGINAL_TITLE = document.title;
+var ROUTABLE_PAGES = ['home', 'about', 'coaches', 'details', 'blog', 'payment'];
 
 function pageFromPath() {
   var seg = window.location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+  var m = seg.match(/^blog\/([a-z0-9-]+)$/);
+  if (m && findPost(m[1])) { renderPost(m[1]); return 'blog-post'; }
   return ROUTABLE_PAGES.indexOf(seg) !== -1 ? seg : 'home';
 }
 
@@ -2429,6 +2586,7 @@ function goPage(id, fromHistory) {
   }
   var target = document.getElementById('page-' + id);
   if (target) target.classList.add('active');
+  if (id !== 'blog-post') document.title = ORIGINAL_TITLE;
 
   // Keep the browser URL in sync with the visible page (home lives at "/")
   if (!fromHistory && ROUTABLE_PAGES.indexOf(id) !== -1) {
@@ -2441,7 +2599,7 @@ function goPage(id, fromHistory) {
   var btns = document.querySelectorAll('.nav-links button');
   for (var j = 0; j < btns.length; j++) {
     btns[j].classList.remove('active');
-    if (btns[j].getAttribute('data-page') === id) {
+    if (btns[j].getAttribute('data-page') === id || (id === 'blog-post' && btns[j].getAttribute('data-page') === 'blog')) {
       btns[j].classList.add('active');
     }
   }
@@ -2522,14 +2680,165 @@ function applyWinterSettings(now) {
     document.getElementById('pay-label').textContent = 'Secure checkout · powered by Stripe';
   }
   var track = document.getElementById('announce-track');
-  var items = [
+  var items = [];
+  if (now < WINTER.sessionEnds) items.push('<a href="javascript:openSessionSignup()">Free session &middot; <b>Tue Dec 22, 7 PM CT</b> &middot; Sign up &rarr;</a>');
+  items = items.concat([
     'Winter Bootcamp &middot; <b>Jan 1&ndash;5</b>',
     'Grades 7 to 10, <b>new through varsity</b>',
     'Online &middot; <b>$' + price + '</b>' + (early ? ' through Dec 29' : '')
-  ];
+  ]);
   track.innerHTML = items.map(function(t) { return '<span>' + t + '</span>'; }).join('<span class="dot">/</span>');
 }
 
+// Blog posts. Add a new guide by adding an object to this list.
+var blogPosts = [
+  {
+    slug: 'how-a-lincoln-douglas-round-works',
+    title: 'How a Lincoln-Douglas round works',
+    dek: 'The seven speeches, who gives them, and what each one is for. A guide for brand new debaters and their parents.',
+    minutes: 5,
+    body: `
+<p>Lincoln-Douglas debate, or LD, is a one-on-one debate. Two students argue about a resolution, a single sentence that changes every two months. The affirmative argues the resolution is true. The negative argues it is false. A judge listens to the whole round, takes notes, and picks a winner.</p>
+<p>A round takes about 45 minutes. It always follows the same order, so once you know it, every tournament feels familiar.</p>
+<h2>The speeches</h2>
+<table class="post-table">
+  <tr><th>Speech</th><th>Who</th><th>Time</th></tr>
+  <tr><td>Affirmative constructive (AC)</td><td>Affirmative</td><td>6 min</td></tr>
+  <tr><td>Cross-examination</td><td>Negative asks</td><td>3 min</td></tr>
+  <tr><td>Negative constructive (NC)</td><td>Negative</td><td>7 min</td></tr>
+  <tr><td>Cross-examination</td><td>Affirmative asks</td><td>3 min</td></tr>
+  <tr><td>First affirmative rebuttal (1AR)</td><td>Affirmative</td><td>4 min</td></tr>
+  <tr><td>Negative rebuttal (NR)</td><td>Negative</td><td>6 min</td></tr>
+  <tr><td>Second affirmative rebuttal (2AR)</td><td>Affirmative</td><td>3 min</td></tr>
+</table>
+<p>Each debater also gets prep time, usually four or five minutes in total, to use between speeches however they like. Check your tournament's rules, because times can vary a little by league.</p>
+<h2>What each speech does</h2>
+<p><strong>The constructives</strong> are where debaters present their main arguments. The affirmative reads a prepared case. The negative reads its own case and usually starts answering the affirmative's too. Both of these speeches are mostly written before the tournament.</p>
+<p><strong>Cross-examination</strong> is three minutes of questions. It is not a speech. The goal is to understand the other side's arguments and get answers you can use later, such as "So you agree that your evidence only talks about the United States?"</p>
+<p><strong>The rebuttals</strong> are where the round is won. Debaters answer what the other side said, defend their own arguments, and explain to the judge why they are ahead. You can't bring brand new arguments into the last rebuttals. You extend and compare what is already in the round.</p>
+<h2>Value and criterion</h2>
+<p>Most traditional LD cases start with a <strong>value</strong>, the big goal the round is about, such as justice or morality. Then comes a <strong>criterion</strong>, the way to measure whether that goal is met, such as "protecting human rights" or "maximizing well-being." The rest of the case argues that the debater's side meets the criterion better. If that sounds abstract, it gets clearer the first time you hear a real case.</p>
+<h2>How the judge decides</h2>
+<p>Judges take notes during the round, called a flow. At the end, they ask which arguments are still standing, which ones were answered, and which ones matter most. A good rebuttal makes that easy by saying exactly why the debater's arguments outweigh the opponent's.</p>
+<div class="post-note"><p><strong>For parents:</strong> you don't need to understand every argument to help. Ask your child after each round what the other side's best argument was and how they answered it. That one question builds the habit that wins rounds.</p></div>
+`
+  },
+  {
+    slug: 'writing-your-first-ld-case',
+    title: 'Writing your first LD case',
+    dek: 'A simple structure that works for almost any resolution, and the three parts every argument needs.',
+    minutes: 6,
+    body: `
+<p>Your case is the speech you write before the tournament and read in your first constructive. A good first case doesn't need to be clever. It needs to be clear, organized, and easy for a judge to follow while taking notes.</p>
+<h2>A structure that works</h2>
+<ol>
+  <li><strong>A short introduction.</strong> One or two sentences, sometimes with a quote, that set up your side.</li>
+  <li><strong>The resolution and definitions.</strong> Read the resolution and define any word that could be argued about.</li>
+  <li><strong>Your value and criterion.</strong> The goal of the round and how to measure it. Explain in a sentence or two why your criterion is the right way to judge.</li>
+  <li><strong>Two or three contentions.</strong> These are your main arguments. Each one should connect back to your criterion.</li>
+  <li><strong>A short conclusion.</strong> Restate what you proved.</li>
+</ol>
+<h2>Every contention needs three parts</h2>
+<p>Coaches often call this claim, warrant, impact.</p>
+<ul>
+  <li><strong>Claim:</strong> what you are arguing, in one sentence. For example, "Banning this practice protects workers."</li>
+  <li><strong>Warrant:</strong> why it is true. This is your reasoning and your evidence. In debate, a quoted piece of evidence with its source is called a card.</li>
+  <li><strong>Impact:</strong> why it matters. Tie it back to your criterion, such as "This meets my criterion because it protects workers' rights."</li>
+</ul>
+<p>The most common gap in a new debater's case is a missing warrant. A claim followed by a quote that doesn't actually prove the claim. Read each card and ask, "Does this say what my tagline says it says?"</p>
+<h2>Finding evidence</h2>
+<p>Look for sources that a judge would trust: academic journals, well-known newspapers, books by experts, and government or research reports. Write down the author, their qualifications, the publication, and the date. Cut the part of the article that makes the argument, not just a sentence that mentions the topic.</p>
+<h2>Timing it</h2>
+<p>Your affirmative case has to fit in six minutes. Read it out loud with a timer before the tournament. If it runs long, cut the weakest contention instead of trying to talk faster. A clear five and a half minutes beats a rushed six every time.</p>
+<h2>Write the negative too</h2>
+<p>You will debate both sides at a tournament, so you need a negative case as well. The same structure works. Leave yourself time in the seven-minute negative constructive to answer the affirmative, so aim for a case that runs about four or five minutes.</p>
+`
+  },
+  {
+    slug: 'common-novice-debate-mistakes',
+    title: 'Six common novice mistakes, and how to fix them',
+    dek: 'Almost every new debater makes these. Each one has a simple fix you can practice at home.',
+    minutes: 5,
+    body: `
+<p>Losing early rounds is normal. What matters is losing them for reasons you can fix. These are the mistakes our coaches see most often from first-year debaters.</p>
+<h2>1. Not flowing</h2>
+<p>If you don't write down what your opponent said, you can't answer it. Many new debaters only take notes on their own arguments. <strong>Fix:</strong> use a separate column for each speech and write down every argument in a few words. Practice by flowing a recorded round online.</p>
+<h2>2. Dropping arguments</h2>
+<p>An argument you don't answer is usually treated as true. A new debater might answer three of the opponent's four points and lose on the fourth. <strong>Fix:</strong> before every rebuttal, look down your flow and make sure every argument has at least a short answer.</p>
+<h2>3. Using cross-examination to argue</h2>
+<p>Cross-examination is for questions. Making speeches in it wastes your time and annoys judges. <strong>Fix:</strong> plan three or four questions before the round. Ask short questions and move on once you have the answer.</p>
+<h2>4. Not weighing</h2>
+<p>Both debaters usually win some arguments. The judge needs to know which ones matter more. <strong>Fix:</strong> in every rebuttal, say why your argument outweighs theirs. For example, it affects more people, it is more likely, or it matters more under the criterion.</p>
+<h2>5. Going too fast, or too slow</h2>
+<p>Speed only helps if the judge can follow you. Talking quickly with no pauses usually loses to clear, steady speaking. Running out of things to say with a minute left loses too. <strong>Fix:</strong> practice your rebuttals out loud with a timer, and watch the judge to see whether they are still writing.</p>
+<h2>6. Repeating instead of extending</h2>
+<p>Rereading your case in a rebuttal isn't the same as defending it. <strong>Fix:</strong> to extend an argument, name it, say what the opponent said about it, explain why your argument still holds, and say why it matters.</p>
+`
+  },
+  {
+    slug: 'habits-of-debaters-who-start-winning',
+    title: 'Habits of debaters who start winning',
+    dek: 'What separates debaters stuck at 2-4 from the ones who start breaking. Small habits, repeated every week.',
+    minutes: 5,
+    body: `
+<p>Most debaters don't jump from losing to winning because of one brilliant argument. They get there with a few habits done every week. These are the ones we see again and again in students who start breaking.</p>
+<h2>They redo speeches</h2>
+<p>After a tournament, they pick one rebuttal they gave and give it again at home, using their flow from the round. The second try is almost always better, and that improvement carries into the next tournament.</p>
+<h2>They read their ballots</h2>
+<p>Judges write down why they voted. Debaters who improve read every ballot, even the wins, and look for patterns. If three judges say "no weighing," that is next week's practice plan.</p>
+<h2>They collapse</h2>
+<p>In the final rebuttal, strong debaters don't try to win everything. They pick the one or two arguments they are most clearly ahead on and spend their time there. Going for fewer arguments, explained well, wins more rounds.</p>
+<h2>They prepare answers in advance</h2>
+<p>By the second tournament on a topic, the common arguments are predictable. Good debaters write short, prepared answers, called blocks, to the arguments they keep hearing. That frees up their prep time for the arguments they haven't seen before.</p>
+<h2>They drill</h2>
+<p>Ten minutes a day of speaking drills helps more than one long session the night before a tournament. Reading a card out loud clearly, giving a one-minute rebuttal to a single argument, and asking cross-examination questions all count.</p>
+<h2>They ask for feedback</h2>
+<p>After a round, they politely ask the judge what they could have done better, if the tournament allows it. Most judges are happy to give one or two tips, and those tips are often the most useful advice a debater gets all season.</p>
+<div class="post-note"><p>None of these habits require natural talent. They require a plan and someone to practice with. That's what our camp is built around: short lessons, lots of speaking, and feedback from coaches who built these habits themselves.</p></div>
+`
+  }
+];
+
+function findPost(slug) {
+  for (var i = 0; i < blogPosts.length; i++) if (blogPosts[i].slug === slug) return blogPosts[i];
+  return null;
+}
+
+function blogCard(p) {
+  return '<div class="blog-card" onclick="openPost(\'' + p.slug + '\')">' +
+    '<div class="blog-card-meta">Guide &middot; ' + p.minutes + ' min read</div>' +
+    '<h3>' + p.title + '</h3><p>' + p.dek + '</p>' +
+    '<span class="blog-card-link">Read the guide &rarr;</span></div>';
+}
+
+function renderBlogLists() {
+  var list = document.getElementById('blog-list');
+  if (list) list.innerHTML = blogPosts.map(blogCard).join('');
+  var teasers = document.getElementById('blog-teasers');
+  if (teasers) teasers.innerHTML = blogPosts.map(blogCard).join('');
+}
+
+function renderPost(slug) {
+  var p = findPost(slug);
+  if (!p) return;
+  document.getElementById('post-meta').innerHTML = 'Guide &middot; ' + p.minutes + ' min read &middot; Champ Camp coaches';
+  document.getElementById('post-title').textContent = p.title;
+  document.getElementById('post-dek').textContent = p.dek;
+  document.getElementById('post-body').innerHTML = p.body;
+  var others = blogPosts.filter(function(o) { return o.slug !== slug; }).slice(0, 2);
+  document.getElementById('post-more').innerHTML = '<div class="post-more-label">More guides</div><div class="blog-list">' + others.map(blogCard).join('') + '</div>';
+  document.title = p.title + ' | Champ Camp';
+}
+
+function openPost(slug, fromHistory) {
+  renderPost(slug);
+  goPage('blog-post', true);
+  if (!fromHistory && window.location.pathname !== '/blog/' + slug) {
+    history.pushState({ page: 'blog-post', slug: slug }, '', '/blog/' + slug);
+  }
+}
+
+renderBlogLists();
 applyWinterSettings(new Date());
 renderCoachGrid();
 renderTestimonials();
@@ -2539,7 +2848,7 @@ initScrollMotion();
 var initialPage = pageFromPath();
 goPage(initialPage, true);
 // Normalize the history entry so Back works from a deep link
-history.replaceState({ page: initialPage }, '', initialPage === 'home' ? '/' : '/' + initialPage);
+if (initialPage !== 'blog-post') history.replaceState({ page: initialPage }, '', initialPage === 'home' ? '/' : '/' + initialPage);
 
 // Back/forward buttons swap pages without reloading
 window.addEventListener('popstate', function() {
@@ -2657,6 +2966,12 @@ for (var i = 0; i < allFades.length; i++) {
       emailInput.style.borderColor = 'var(--red)';
       return;
     }
+    var heard = document.getElementById('wl-heard').value;
+    if (!heard) {
+      errorEl.textContent = 'Please tell us how you heard about Champ Camp.';
+      errorEl.style.display = 'block';
+      return;
+    }
     errorEl.style.display = 'none';
     emailInput.style.borderColor = '';
 
@@ -2670,7 +2985,7 @@ for (var i = 0; i < allFades.length; i++) {
     fetch(FORMSPREE_ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ email: email, source: source, page: window.location.href })
+      body: JSON.stringify({ email: email, heard_about_us: heard, source: source, page: window.location.href })
     }).then(function (res) {
       if (!res.ok) throw new Error('Signup failed: ' + res.status);
       showSuccess(email);
@@ -2684,6 +2999,7 @@ for (var i = 0; i < allFades.length; i++) {
 
   function showSuccess(email) {
     markSubmitted();
+    try { localStorage.setItem('champcamp_heard_answered', '1'); } catch (e) {}
     if (typeof fbq === 'function') {
       fbq('track', 'Lead', { content_name: source });
     }
@@ -2694,6 +3010,44 @@ for (var i = 0; i < allFades.length; i++) {
 
   if (!alreadySubmitted()) {
     setTimeout(openPopup, SHOW_DELAY_MS);
+  }
+
+  // One-question "How did you hear about us?" card. Shows once per browser,
+  // 20 seconds after the signup popup is closed (or 15s after load if that was already done).
+  var HEARD_KEY = 'champcamp_heard_answered';
+  var heardCard = document.getElementById('heard-card');
+  function heardDone() { try { return localStorage.getItem(HEARD_KEY) === '1'; } catch (e) { return false; } }
+  function markHeard() { try { localStorage.setItem(HEARD_KEY, '1'); } catch (e) {} }
+  var heardTimer = null;
+  function scheduleHeard(ms) {
+    if (heardDone() || heardTimer) return;
+    heardTimer = setTimeout(function () {
+      if (heardDone() || overlay.classList.contains('show')) { heardTimer = null; scheduleHeard(10000); return; }
+      heardCard.classList.add('show');
+    }, ms);
+  }
+  closeBtn.addEventListener('click', function () { scheduleHeard(20000); });
+  overlay.addEventListener('click', function (e) { if (e.target === overlay) scheduleHeard(20000); });
+  if (alreadySubmitted()) scheduleHeard(15000);
+  document.getElementById('heard-close').addEventListener('click', function () {
+    heardCard.classList.remove('show');
+    markHeard();
+  });
+  var heardBtns = document.querySelectorAll('#heard-opts button');
+  for (var h = 0; h < heardBtns.length; h++) {
+    heardBtns[h].addEventListener('click', function () {
+      var answer = this.textContent;
+      markHeard();
+      fetch(FORMSPREE_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ heard_about_us: answer, source: 'How did you hear about us card', page: window.location.href })
+      }).catch(function () {});
+      document.getElementById('heard-opts').style.display = 'none';
+      document.querySelector('.heard-q').style.display = 'none';
+      document.getElementById('heard-thanks').style.display = 'block';
+      setTimeout(function () { heardCard.classList.remove('show'); }, 2200);
+    });
   }
 })();
 </script>
